@@ -53,6 +53,8 @@ next-env.d.ts
 # Archives
 *.zip
 *.bundle
+*.tar.gz
+*.tgz
 
 # Scratch / testing artifacts
 scratch/
